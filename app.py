@@ -133,7 +133,7 @@ with tab1:
         fig2 = px.bar(monthly, x="month", y="re_entries", title="Re-entry events per month",
                       labels={"month": "Month", "re_entries": "Re-entry events"})
         st.plotly_chart(fig2)
-        st.caption("The December spike is driven largely by seasonal (Christmas) songs returning to the chart.")
+        st.caption("December 2024 has the most re-entries of any month. Christmas-themed songs account for only a small part of it, so the peak is not mainly seasonal.")
 
 # ---------------------------------------------------------------
 # TAB 2: Momentum spike detection
